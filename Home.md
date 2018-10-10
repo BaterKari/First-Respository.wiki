@@ -5,4 +5,5 @@ Welcome to the First-Respository wiki! This repository involves a completely not
 3. Two additional teams were added on October 5, 2018. The two teams were the; Yonkers Yankees, The Bronxville Bombers.
 4. On October 7, 2018 the fictional team rosters were added for; The Hastings Hitters; The Dobbs Ferry Dodgers.
 5. On October 8,2018 two additional team rosters were added for; The Irvington Indians and The Tarrytown Titans.
-6. A new team roster for the Scarsdale Sliders was added. Additionally the NBA Rulebook was also added in .pdf format.
+6. Two changes on October 9, 2018: A new team roster for the Scarsdale Sliders was added. Additionally the NBA Rulebook was      also added in .pdf format.
+7. The team roster for the Tuckahoe Travelers was added on October 10, 2018.
